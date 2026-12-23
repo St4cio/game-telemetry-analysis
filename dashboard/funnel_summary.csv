@@ -1,0 +1,6 @@
+stage,players,pct_of_install,step_conv_pct,dropoff_pct
+Installed,650,100.0,100.0,0.0
+Completed level 1,650,100.0,100.0,0.0
+Reached level 5,632,97.23,97.23,2.77
+Reached level 10,575,88.46,90.98,9.02
+Made a purchase,41,6.31,7.13,92.87
